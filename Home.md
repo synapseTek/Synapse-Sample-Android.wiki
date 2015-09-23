@@ -344,3 +344,8 @@ Finally set your new classes in your <strong>AndroidManifest.xml</strong>.
 <span class="indent-1">&lt;/intent-filter&gt;</span>
 &lt;/receiver&gt;
 &lt;service android:name=".MyRegionIntentService" /&gt;</code></pre>
+
+<h2 id="sample">Sample Project Source Code</h2>
+The end results of following this guide have been packaged into a project for your convenience.
+
+Download <a href="https://github.com/synapseTek/Synapse-Sample-Android" target="_blank">Check out our Sample App on GitHub</a>
